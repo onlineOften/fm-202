@@ -1,0 +1,13 @@
+# the start screen, the panel by itself; HOME held: nothing at 4.9 s, the QR code at 5; let go: it stays; a button closes it
+500 shot
+3000 shot
+3500 btndown 8
+8400 shot
+8600 shot
+9000 btnup 8
+9500 shot
+9600 btn 4
+9800 shot
+10000 btn 4
+10200 shot
+10300 end

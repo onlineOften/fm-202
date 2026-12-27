@@ -1,0 +1,32 @@
+# four pitches in even quarters, then their rhythm tapped with EDIT: long, short, short, long; played back
+100 btn 9
+200 btn 11
+300 btndown 2
+1700 btnup 2
+1710 btn 10
+1720 btndown 2
+3000 btnup 2
+3010 btn 10
+3020 btn 13
+3100 keys 0x10
+3150 keys 0
+3200 keys 0x40
+3250 keys 0
+3300 keys 0x80
+3350 keys 0
+3400 keys 0x200
+3450 keys 0
+3500 btn 13
+3600 btn 13
+4000 btn 12
+6000 btndown 6
+6400 btnup 6
+6750 btndown 6
+6850 btnup 6
+7000 btndown 6
+7100 btnup 6
+7250 btndown 6
+7700 btnup 6
+7800 btn 12
+9000 btn 12
+11900 end

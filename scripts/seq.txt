@@ -1,0 +1,37 @@
+# both lines cleared; four steps written, played once (CYCLE off); then a real-time take, played back
+100 btn 9
+200 btn 11
+300 btndown 2
+1700 btnup 2
+1710 btn 10
+1720 btndown 2
+3000 btnup 2
+3010 btn 10
+3020 btn 13
+3100 keys 0x10
+3150 keys 0
+3200 keys 0x40
+3250 keys 0
+3300 btn 6
+3400 keys 0x80
+3450 keys 0
+3460 btn 4
+3470 btn 13
+3480 btn 7
+3490 enc 4 -1
+4000 btn 12
+7000 btn 11
+7100 btn 13
+7200 btn 12
+9200 keys 0x1
+9400 keys 0
+9700 keys 0x4
+9900 keys 0
+10200 keys 0x10
+10700 keys 0x80
+10900 keys 0
+10950 shot
+11000 btn 12
+11200 shot
+11500 btn 12
+14000 end
