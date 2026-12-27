@@ -1,0 +1,15 @@
+{
+  "what": "A mono synth with a two-channel step sequencer, modelled on the Roland MC-202. Saw, pulse and sub go into a self-oscillating 24 dB filter. 2,600 steps with their own length, gate, accent and slide: write them, play them live or tap the rhythm. 32 factory sounds, 32 of your own, 8 tapes for songs.",
+  "displayname": "FM-202",
+  "author": "drip-133",
+  "kinds": [
+    "synth"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "image": "docs/img/vcf.png",
+  "color": "#FF9628",
+  "sounds": "none",
+  "verify": "hub-27dbe6b3"
+}
