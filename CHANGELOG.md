@@ -1,10 +1,20 @@
 # Changelog
 
+## 0.7a
+
+The same firmware as 0.7 with a new version label. The build takes a letter after the number.
+
+## 0.7
+
+The GLO pages show the firmware version at the top, in the battery's place.
+
+## 0.6
+
+A new built-in demo: two bars in D minor, more than an octave higher.
+
 ## 0.5
 
 Fixed: SEL on the GLO pages taps the tempo, as the screen says (it jumped to the mixer). An illustrated manual.
-
-The package has its own identity now: FM-1_20213305 (it was FM-1_952, which other firmwares use too).
 
 ## 0.4
 
